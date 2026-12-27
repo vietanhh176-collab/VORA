@@ -1,0 +1,12 @@
+# Only publish the reviewed source and documentation.
+*
+!.gitignore
+!README.md
+!README.en.md
+!requirements.txt
+!vora.py
+!test_vora.py
+!LICENSE
+!THIRD_PARTY_NOTICES.md
+!SECURITY.md
+!CONTRIBUTING.md
