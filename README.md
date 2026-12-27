@@ -2,8 +2,8 @@
 
 **Vietnamese Offline Recognition Assistant** · [English](README.en.md)
 
-Tác giả và người duy trì **Hoàng Việt Anh** · [@vietanhh176-collab](https://github.com/vietanhh176-collab)  
-© 2026 Hoàng Việt Anh
+Tác giả và người duy trì **Vietanhtg (Hoàng Việt Anh)** · [@vietanhh176-collab](https://github.com/vietanhh176-collab)  
+© 2026 Hoàng Việt Anh (Vietanhtg)
 
 VORA chuyển lời nói tiếng Việt thành văn bản trên Windows. Bạn có thể đọc từ mic hoặc tệp âm thanh. Sau khi cài thư viện và tải mô hình, VORA chạy trên máy, không cần khóa API.
 
