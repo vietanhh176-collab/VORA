@@ -2,6 +2,9 @@
 
 **Vietnamese Offline Recognition Assistant** · [Tiếng Việt](README.md)
 
+Created and maintained by **Hoàng Việt Anh** · [@vietanhh176-collab](https://github.com/vietanhh176-collab)  
+© 2026 Hoàng Việt Anh
+
 Transcribe Vietnamese speech from a microphone or a local file on Windows. After dependencies and weights are installed, recognition runs locally without an API key.
 
 ## Quick start

@@ -1,4 +1,8 @@
 # SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Hoàng Việt Anh
+# VORA - Vietnamese Offline Recognition Assistant
+# Author: Hoàng Việt Anh
+# GitHub: https://github.com/vietanhh176-collab
 import tempfile
 import unittest
 import wave
